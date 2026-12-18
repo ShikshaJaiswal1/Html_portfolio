@@ -1,0 +1,24 @@
+HTML (HyperText Markup Language) is the standard markup language used to create and structure content
+on the web. It defines the structure of web pages using elements such as headings, paragraphs, links,
+images, lists, and more. HTML works alongside CSS (for styling) and JavaScript (for interactivity) to
+build modern websites.
+
+H1 is the top level headings.
+Dont skip level like going from H1 to H3, dont jump.
+Not a good thing.
+
+
+Void elements = horizontal row, break line so a void element is an element in which we cannot put content inside, forbidden to put content inside <hr /><br />.
+Whereas in non void element we put content inside like <H1></H1> <p></p>
+
+List - 1 Ordered lists
+       2 Unordered Lists
+
+We can also start our list from a particular number or style.
+<ol start = "5"></ol>
+
+../essay.docx = go up a folder
+./dog.png= current folder
+
+Web Hosting?
+Process of making your website o everyone on the internet. 

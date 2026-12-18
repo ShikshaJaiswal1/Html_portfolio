@@ -1,0 +1,15 @@
+<!DOCTYPE html> (IT TELLS THE BROWSER IN WHICH VERSION OF HTML THE FILE WAS WRITTEN IN AND WE HAVE WRIITTEN OUR CODE IN HTML)
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head> (Include things that will help the website render in the browser correctly but it doesnot include any content like text or image but it is hidden from the users.)
+
+<body>
+
+</body>
+
+</html>
+
